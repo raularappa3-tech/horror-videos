@@ -1,0 +1,14 @@
+k/
+kq/
+r/
+*.ppm
+*.mp4
+*.o
+*.so
+rend
+__pycache__/
+mix.wav
+vo.wav
+l.txt
+order.txt
+caps.ass
